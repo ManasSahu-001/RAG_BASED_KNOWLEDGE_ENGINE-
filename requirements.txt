@@ -1,0 +1,23 @@
+# Document Loaders
+langchain
+langchain-community
+langchain-experimental
+langchain-huggingface
+pymupdf
+beautifulsoup4
+requests
+youtube-transcript-api
+pytube
+
+# Vector Store
+chromadb
+
+# Embeddings & LLM
+sentence-transformers
+huggingface-hub
+transformers
+
+# Environment
+python-dotenv
+langchain-google-genai
+langchain-groq
